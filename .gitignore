@@ -1,0 +1,65 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editor temporary and local state
+*.swp
+*.swo
+*~
+*.tmp
+*.temp
+.vs/
+*.suo
+*.user
+
+# Local environment and private credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+!.env.*.example
+!.env.*.sample
+!.env.*.template
+.ssh/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Installed dependencies and Python virtual environments
+node_modules/
+.pnpm-store/
+.venv/
+venv/
+
+# Generated files and tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+dist/
+build/
+coverage/
+.coverage
+.coverage.*
+htmlcov/
+.cache/
+.next/
+.nuxt/
+.output/
+.parcel-cache/
+.turbo/
+*.tsbuildinfo
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
